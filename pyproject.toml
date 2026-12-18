@@ -4,7 +4,7 @@ build-backend = "uv_build"
 
 [project]
 name = "know_your_ip"
-description = "Batch IP address enrichment for research: rate-limit aware, cached, reproducible, and useful without API keys"
+description = "Look up location, blocklist status, Shodan and Censys results for lists of IP addresses, within API rate limits"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -82,6 +82,7 @@ Homepage = "https://github.com/themains/know-your-ip"
 Repository = "https://github.com/themains/know-your-ip"
 Documentation = "https://themains.github.io/know-your-ip/"
 "Bug Tracker" = "https://github.com/themains/know-your-ip/issues"
+Changelog = "https://github.com/themains/know-your-ip/blob/master/CHANGELOG.md"
 
 [project.scripts]
 know_your_ip = "know_your_ip.core:main"
