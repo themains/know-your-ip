@@ -1,4 +1,4 @@
-# Know Your IP
+# Know Your IP: location, blocklist and scan data for lists of IP addresses
 
 [![PyPI version](https://img.shields.io/pypi/v/know_your_ip.svg)](https://pypi.python.org/pypi/know_your_ip)
 [![CI](https://github.com/themains/know-your-ip/workflows/CI/badge.svg)](https://github.com/themains/know-your-ip/actions)
