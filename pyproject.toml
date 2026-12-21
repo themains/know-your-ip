@@ -59,7 +59,7 @@ test = [
     "pytest-cov",
     "pytest-mock",
     "responses>=0.25",
-    "hypothesis>=6",
+    "hypothesis>=6.173.3",
     # The shipped notebook is executed, not just parsed. It broke in 0.4.0 and
     # nothing caught it because nothing ran it.
     "nbclient>=0.10",
