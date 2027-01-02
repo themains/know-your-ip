@@ -182,7 +182,7 @@ historical sources land they'll honor the same contract.
 
 ## Install
 
-Python 3.11+.
+Python 3.14+.
 
 ```bash
 pip install know_your_ip

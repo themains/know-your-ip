@@ -97,7 +97,7 @@ def reverse_dns(ip: str, timeout: float = 5.0) -> dict[str, Any]:
     socket.setdefaulttimeout(timeout)
     try:
         hostname, _, _ = socket.gethostbyaddr(ip)
-    except (OSError, socket.herror, socket.gaierror):
+    except OSError, socket.herror, socket.gaierror:
         return {}
     finally:
         socket.setdefaulttimeout(original)
