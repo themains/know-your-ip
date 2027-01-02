@@ -55,4 +55,4 @@ two scrapers were removed for that reason.
 ## Conduct
 
 Contributors are expected to follow the
-[Contributor Code of Conduct](https://contributor-covenant.org/version/1/0/0/).
+[Contributor Code of Conduct](https://www.contributor-covenant.org/version/1/0/0/).
