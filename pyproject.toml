@@ -52,7 +52,7 @@ dev = [
     "build",
     "twine",
     "pyright>=1.1.390",
-    "pydoclint>=0.5",
+    "pydoclint>=0.12.1",
     "pytest>=8",
 ]
 test = [
@@ -60,7 +60,7 @@ test = [
     "pytest-cov",
     "pytest-mock",
     "responses>=0.25",
-    "hypothesis>=6.173.3",
+    "hypothesis>=6.179.0",
     # The shipped notebook is executed, not just parsed. It broke in 0.4.0 and
     # nothing caught it because nothing ran it.
     "nbclient>=0.10",
