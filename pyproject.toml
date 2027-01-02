@@ -31,7 +31,7 @@ requires-python = ">=3.14"
 dependencies = [
     "maxminddb>=3.0",
     "requests>=2.31",
-    "pydantic>=2.9.0"
+    "pydantic>=2.12.0"
 ]
 version = "0.6.2"
 
