@@ -18,7 +18,8 @@ classifiers = [
     "Intended Audience :: Developers",
     "Intended Audience :: System Administrators",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Topic :: Internet",
     "Topic :: Security",
     "Topic :: Scientific/Engineering :: Information Analysis",
@@ -26,11 +27,11 @@ classifiers = [
     "Topic :: System :: Networking",
     "Topic :: Utilities"
 ]
-requires-python = ">=3.13"
+requires-python = ">=3.14"
 dependencies = [
     "maxminddb>=3.0",
     "requests>=2.31",
-    "pydantic>=2.9.0"
+    "pydantic>=2.12.0"
 ]
 version = "0.6.2"
 
@@ -38,9 +39,9 @@ version = "0.6.2"
 # Real optional features. timezonefinder ships wheels only for linux-x86_64 and
 # is ~55MB; every other platform builds it from source. MaxMind's City database
 # already reports location.time_zone, so this is an opt-in cross-check.
-timezone = ["timezonefinder>=6.5.8"]
+timezone = ["timezonefinder>=8.1.0"]
 shodan = ["shodan>=1.31"]
-pandas = ["pandas>=2.2.3"]
+pandas = ["pandas>=2.3.3"]
 
 [dependency-groups]
 dev = [
@@ -89,7 +90,7 @@ know_your_ip = "know_your_ip.core:main"
 
 [tool.ruff]
 line-length = 88
-target-version = "py313"
+target-version = "py314"
 
 [tool.ruff.lint]
 external = ["DOC"]
